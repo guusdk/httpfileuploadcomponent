@@ -123,7 +123,7 @@
     <dependency>
       <groupId>org.igniterealtime.whack</groupId>
       <artifactId>core</artifactId>
-      <version>3.1.0</version>
+      <version>3.2.0</version>
     </dependency>
 
     <!-- Used directly. Declared here as well, to use a newer version than the one that Whack depends on. -->
