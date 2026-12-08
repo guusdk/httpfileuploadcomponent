@@ -126,6 +126,13 @@
       <version>3.1.0</version>
     </dependency>
 
+    <!-- Used directly. Declared here as well, to use a newer version than the one that Whack depends on. -->
+    <dependency>
+      <groupId>org.igniterealtime</groupId>
+      <artifactId>tinder</artifactId>
+      <version>2.2.0</version>
+    </dependency>
+
     <dependency>
       <groupId>commons-cli</groupId>
       <artifactId>commons-cli</artifactId>
