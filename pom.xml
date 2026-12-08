@@ -51,7 +51,7 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <!-- All Jetty modules must be on the same release. -->
-    <jetty.version>12.0.36</jetty.version>
+    <jetty.version>12.0.42</jetty.version>
   </properties>
 
   <build>
